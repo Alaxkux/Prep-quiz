@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upper Limb &amp; Breast Anatomy Prep — Made With Love for My Baby Girl ❤️🩺</title>
+  <style>
+    /* ==========================================================================
+       DESIGN TOKENS & RESET (Zero external dependencies for instant offline/mobile loading)
+       ========================================================================== */
+    :root {
+      --bg-gradient-start: #fff5f7;
+      --bg-gradient-end: #fdf2f8;
+      --surface: #ffffff;
+      --surface-soft: #fff9fb;
+      --border: #f3d6e0;
+      --border-strong: #e5b8c7;
+      --text-primary: #1e293b;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --rose-primary: #e11d48;
+      --rose-hover: #be123c;
+      --rose-soft: #ffe4e6;
+      --rose-badge: #fff1f2;
+      --green-bg: #ecfdf5;
+      --green-border: #10b981;
+      --green-text: #065f46;
+      --red-bg: #fef2f2;
+      --red-border: #ef4444;
+      --red-text: #991b1b;
+      --amber-bg: #fffbeb;
+      --amber-border: #f59e0b;
+      --amber-text: #92400e;
+      --shadow-sm: 0 2px 8px rgba(190, 18, 60, 0.06);
+      --shadow-md: 0 10px 28px rgba(190, 18, 60, 0.10);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: linear-gradient(160deg, var(--bg-gradient-start) 0%, var(--bg-gradient-end) 100%);
+      color: var(--text-primary);
+      min-height: 100vh;
+      line-height: 1.55;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .app-container {
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto;
+      padding-bottom: 40px;
+    }
+
+    /* ==========================================================================
+       CARDS & COMMON UI ELEMENTS
+       ========================================================================== */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      padding: 24px;
+      margin-bottom: 16px;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    @media (min-width: 640px) {
+      body {
+        padding: 28px 20px;
+      }
+      .card {
+        padding: 32px;
+      }
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--rose-soft);
+      color: var(--rose-primary);
+      font-weight: 700;
+      font-size: 0.8rem;
+      letter-spacing: 0.02em;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--text-primary);
+      line-height: 1.28;
+      margin-bottom: 16px;
+    }
+
+    @media (min-width: 640px) {
+      h1 {
+        font-size: 1.85rem;
+      }
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 700;
+      padding: 14px 22px;
+      border-radius: var(--radius-md);
+      border: none;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      min-height: 48px;
+      text-align: center;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #f43f5e 0%, #e11d48 100%);
+      color: #ffffff;
+      box-shadow: 0 6px 18px rgba(225, 29, 72, 0.28);
+      width: 100%;
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(135deg, #e11d48 0%, #be123c 100%);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text-primary);
+      border: 1.5px solid var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background: var(--rose-badge);
+      border-color: var(--rose-primary);
+      color: var(--rose-primary);
+    }
+
+    .btn-secondary:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+      pointer-events: none;
+    }
+
+    .btn-ghost {
+      background: var(--rose-badge);
+      color: var(--rose-primary);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      font-size: 0.875rem;
+      min-height: 38px;
+      border-radius: var(--radius-sm);
+    }
+
+    .btn-ghost:hover {
+      background: var(--rose-soft);
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* ==========================================================================
+       START SCREEN & PRAYER BOX
+       ========================================================================== */
+    .intro-text {
+      font-size: 1.02rem;
+      color: var(--text-secondary);
+      margin-bottom: 18px;
+    }
+
+    .prayer-box {
+      background: linear-gradient(145deg, #fff1f2 0%, #fff8fa 100%);
+      border-left: 4px solid var(--rose-primary);
+      border-top: 1px solid #fecdd3;
+      border-right: 1px solid #fecdd3;
+      border-bottom: 1px solid #fecdd3;
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+      margin-bottom: 24px;
+    }
+
+    .prayer-title {
+      font-weight: 800;
+      font-size: 0.95rem;
+      color: var(--rose-hover);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .prayer-body {
+      font-size: 0.98rem;
+      color: #334155;
+      font-style: italic;
+      line-height: 1.65;
+    }
+
+    /* Mode Selector */
+    .mode-section {
+      margin-bottom: 24px;
+    }
+
+    .mode-label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 10px;
+    }
+
+    .mode-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 520px) {
+      .mode-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .mode-option {
+      border: 2px solid var(--border);
+      background: var(--surface-soft);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      cursor: pointer;
+      text-align: left;
+      transition: all 0.16s ease;
+    }
+
+    .mode-option.active {
+      border-color: var(--rose-primary);
+      background: var(--rose-badge);
+      box-shadow: 0 4px 12px rgba(225, 29, 72, 0.1);
+    }
+
+    .mode-option-title {
+      font-weight: 700;
+      font-size: 0.96rem;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 4px;
+    }
+
+    .mode-option.active .mode-option-title {
+      color: var(--rose-hover);
+    }
+
+    .mode-option-desc {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    /* ==========================================================================
+       QUIZ HEADER, PROGRESS & NAVIGATOR DRAWER
+       ========================================================================== */
+    .quiz-topbar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .topbar-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .progress-stats {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .progress-stats span {
+      color: var(--rose-primary);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background: #fce7f3;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #fb7185 0%, #e11d48 100%);
+      border-radius: 999px;
+      width: 0%;
+      transition: width 0.3s ease;
+    }
+
+    /* Question Jump Drawer */
+    .navigator-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 14px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .navigator-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+    }
+
+    .navigator-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+      gap: 7px;
+      max-height: 210px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+
+    .nav-dot {
+      height: 38px;
+      border-radius: 8px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.14s ease;
+    }
+
+    .nav-dot.current {
+      border-color: var(--rose-primary);
+      box-shadow: 0 0 0 2px rgba(225, 29, 72, 0.2);
+      color: var(--rose-primary);
+    }
+
+    .nav-dot.answered {
+      background: var(--rose-soft);
+      border-color: #fda4af;
+      color: var(--rose-hover);
+    }
+
+    .nav-dot.instant-correct {
+      background: var(--green-bg);
+      border-color: var(--green-border);
+      color: var(--green-text);
+    }
+
+    .nav-dot.instant-wrong {
+      background: var(--red-bg);
+      border-color: var(--red-border);
+      color: var(--red-text);
+    }
+
+    /* ==========================================================================
+       QUESTION CARD & OPTIONS
+       ========================================================================== */
+    .question-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .q-number-pill {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--rose-primary);
+      background: var(--rose-badge);
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid #fecdd3;
+    }
+
+    .mode-pill {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .question-text {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 20px;
+      line-height: 1.45;
+    }
+
+    .options-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .option-btn {
+      width: 100%;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      text-align: left;
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 0.98rem;
+      color: var(--text-primary);
+      transition: all 0.15s ease;
+      min-height: 52px;
+    }
+
+    .option-btn:hover:not(.locked) {
+      border-color: #fb7185;
+      background: var(--surface-soft);
+    }
+
+    .option-letter {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: #f1f5f9;
+      color: var(--text-secondary);
+      font-weight: 800;
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 1px;
+      transition: all 0.15s ease;
+    }
+
+    .option-label {
+      flex: 1;
+      padding-top: 2px;
+      font-weight: 500;
+    }
+
+    /* Selected state in Exam Mode */
+    .option-btn.selected {
+      border-color: var(--rose-primary);
+      background: var(--rose-badge);
+    }
+
+    .option-btn.selected .option-letter {
+      background: var(--rose-primary);
+      color: #ffffff;
+    }
+
+    .option-btn.selected .option-label {
+      font-weight: 600;
+      color: var(--rose-hover);
+    }
+
+    /* Instant Feedback States */
+    .option-btn.correct-reveal {
+      border-color: var(--green-border);
+      background: var(--green-bg);
+    }
+
+    .option-btn.correct-reveal .option-letter {
+      background: var(--green-border);
+      color: #ffffff;
+    }
+
+    .option-btn.correct-reveal .option-label {
+      color: var(--green-text);
+      font-weight: 700;
+    }
+
+    .option-btn.wrong-reveal {
+      border-color: var(--red-border);
+      background: var(--red-bg);
+    }
+
+    .option-btn.wrong-reveal .option-letter {
+      background: var(--red-border);
+      color: #ffffff;
+    }
+
+    .option-btn.wrong-reveal .option-label {
+      color: var(--red-text);
+      font-weight: 600;
+    }
+
+    .instant-banner {
+      margin-top: 16px;
+      padding: 12px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 0.92rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .instant-banner.is-correct {
+      background: var(--green-bg);
+      color: var(--green-text);
+      border: 1px solid #a7f3d0;
+    }
+
+    .instant-banner.is-wrong {
+      background: var(--red-bg);
+      color: var(--red-text);
+      border: 1px solid #fecaca;
+    }
+
+    .quiz-footer-nav {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .submit-bar {
+      margin-top: 14px;
+      padding-top: 16px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    /* ==========================================================================
+       RESULTS SCREEN & REVIEW LIST
+       ========================================================================== */
+    .score-hero {
+      text-align: center;
+      padding: 12px 0 20px;
+    }
+
+    .score-circle {
+      width: 144px;
+      height: 144px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #fff1f2 0%, #ffe4e6 100%);
+      border: 5px solid var(--rose-primary);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 18px;
+      box-shadow: 0 8px 24px rgba(225, 29, 72, 0.16);
+    }
+
+    .score-fraction {
+      font-size: 1.85rem;
+      font-weight: 900;
+      color: var(--rose-hover);
+      line-height: 1.1;
+    }
+
+    .score-percent {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--rose-primary);
+      margin-top: 4px;
+    }
+
+    .results-message {
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      max-width: 520px;
+      margin: 0 auto 20px;
+    }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .stat-box {
+      padding: 12px 8px;
+      border-radius: var(--radius-md);
+      text-align: center;
+      border: 1px solid var(--border);
+    }
+
+    .stat-box.green {
+      background: var(--green-bg);
+      border-color: #a7f3d0;
+      color: var(--green-text);
+    }
+
+    .stat-box.red {
+      background: var(--red-bg);
+      border-color: #fecaca;
+      color: var(--red-text);
+    }
+
+    .stat-box.amber {
+      background: var(--amber-bg);
+      border-color: #fde68a;
+      color: var(--amber-text);
+    }
+
+    .stat-num {
+      font-size: 1.35rem;
+      font-weight: 800;
+    }
+
+    .stat-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .results-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    @media (min-width: 520px) {
+      .results-actions {
+        flex-direction: row;
+      }
+      .results-actions .btn {
+        flex: 1;
+      }
+    }
+
+    /* Filter Tabs for Review */
+    .filter-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .filter-tab {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--surface);
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .filter-tab.active {
+      background: var(--rose-primary);
+      border-color: var(--rose-primary);
+      color: #ffffff;
+    }
+
+    /* Individual Review Card */
+    .review-item {
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      margin-bottom: 14px;
+      background: var(--surface);
+    }
+
+    .review-item.review-correct {
+      border-left: 5px solid var(--green-border);
+    }
+
+    .review-item.review-wrong {
+      border-left: 5px solid var(--red-border);
+    }
+
+    .review-item.review-skipped {
+      border-left: 5px solid var(--amber-border);
+    }
+
+    .review-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .review-status {
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .review-status.correct {
+      background: var(--green-bg);
+      color: var(--green-text);
+    }
+
+    .review-status.wrong {
+      background: var(--red-bg);
+      color: var(--red-text);
+    }
+
+    .review-status.skipped {
+      background: var(--amber-bg);
+      color: var(--amber-text);
+    }
+
+    .review-q {
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 12px;
+      color: var(--text-primary);
+    }
+
+    .review-answer-line {
+      font-size: 0.9rem;
+      padding: 8px 12px;
+      border-radius: 8px;
+      margin-bottom: 6px;
+    }
+
+    .review-answer-line.user-wrong {
+      background: var(--red-bg);
+      color: var(--red-text);
+      border: 1px solid #fecaca;
+    }
+
+    .review-answer-line.user-skipped {
+      background: var(--amber-bg);
+      color: var(--amber-text);
+      border: 1px solid #fde68a;
+    }
+
+    .review-answer-line.right-ans {
+      background: var(--green-bg);
+      color: var(--green-text);
+      border: 1px solid #a7f3d0;
+      font-weight: 600;
+    }
+
+    /* Custom Modal Dialog (No alert/confirm used) */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 50;
+    }
+
+    .modal-card {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      max-width: 420px;
+      width: 100%;
+      padding: 24px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+      border: 1px solid var(--border);
+    }
+
+    .modal-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: var(--text-primary);
+    }
+
+    .modal-body {
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+    }
+
+    .modal-actions {
+      display: flex;
+      gap: 10px;
+      justify-content: flex-end;
+    }
+  </style>
+</head>
+<body>
+  <main class="app-container">
+    <!-- ======================================================================
+         1. WELCOME / START SCREEN
+         ====================================================================== -->
+    <section id="start-screen" class="card">
+      <div class="badge">Made With Love • 55 Anatomy Questions</div>
+      <h1>Upper Limb &amp; Breast Anatomy Prep — Made With Love for My Baby Girl ❤️🩺</h1>
+
+      <p class="intro-text">
+        Hey my love, I put this practice quiz together just for you so you can crush your anatomy test with confidence.
+      </p>
+
+      <div class="prayer-box">
+        <div class="prayer-title">🙏 A quick prayer for you before you start:</div>
+        <p class="prayer-body">
+          “May God grant you a sharp memory, calm nerves, and total clarity as you go through every question. Every hour you've spent reading will pay off, and excellence will be your portion. Take a deep breath, trust what you know, and go ace this. Wishing you the absolute best—I'm always rooting for you! ❤️✨”
+        </p>
+      </div>
+
+      <div class="mode-section">
+        <span class="mode-label">Choose Your Study Mode</span>
+        <div class="mode-grid">
+          <button type="button" id="mode-exam" class="mode-option active" onclick="selectMode('exam')">
+            <div class="mode-option-title">
+              <span>📝 Exam Mode</span>
+              <span id="check-exam">✓</span>
+            </div>
+            <div class="mode-option-desc">
+              Answer all questions freely and see your full score &amp; answer breakdown at the end.
+            </div>
+          </button>
+
+          <button type="button" id="mode-instant" class="mode-option" onclick="selectMode('instant')">
+            <div class="mode-option-title">
+              <span>⚡ Instant Feedback</span>
+              <span id="check-instant" class="hidden">✓</span>
+            </div>
+            <div class="mode-option-desc">
+              See right away whether each answer is green or red as you study through the questions.
+            </div>
+          </button>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-primary" onclick="startQuiz(false)">
+        Start Quiz ❤️🩺
+      </button>
+    </section>
+
+    <!-- ======================================================================
+         2. ACTIVE QUIZ SCREEN
+         ====================================================================== -->
+    <section id="quiz-screen" class="hidden">
+      <!-- Top Progress & Navigator Toggle -->
+      <div class="quiz-topbar">
+        <div class="topbar-row">
+          <div class="progress-stats">
+            Question <span id="current-q-num">1</span> of <span id="total-q-num">55</span>
+            &nbsp;•&nbsp; Answered: <span id="answered-count">0</span>
+          </div>
+          <button type="button" class="btn btn-ghost" onclick="toggleNavigator()">
+            <span id="nav-toggle-label">All Questions ▾</span>
+          </button>
+        </div>
+        <div class="progress-track">
+          <div id="progress-fill" class="progress-fill"></div>
+        </div>
+      </div>
+
+      <!-- Collapsible Question Jump Grid -->
+      <div id="navigator-panel" class="navigator-panel hidden">
+        <div class="navigator-header">
+          <span>Tap any number to jump directly:</span>
+          <button type="button" class="btn btn-ghost" style="padding: 4px 10px; min-height: 28px;" onclick="toggleNavigator()">Close ✕</button>
+        </div>
+        <div id="navigator-grid" class="navigator-grid"></div>
+      </div>
+
+      <!-- Main Question Card -->
+      <div class="card">
+        <div class="question-meta">
+          <span id="q-pill" class="q-number-pill">Question 1</span>
+          <span id="mode-indicator" class="mode-pill">Exam Mode</span>
+        </div>
+
+        <div id="question-text" class="question-text"></div>
+
+        <div id="options-list" class="options-list"></div>
+
+        <div id="instant-feedback-box" class="instant-banner hidden"></div>
+
+        <div class="quiz-footer-nav">
+          <button type="button" id="prev-btn" class="btn btn-secondary" onclick="prevQuestion()">
+            ← Previous
+          </button>
+          <button type="button" id="next-btn" class="btn btn-secondary" onclick="nextQuestion()">
+            Next →
+          </button>
+        </div>
+
+        <div class="submit-bar">
+          <button type="button" id="finish-btn" class="btn btn-primary" onclick="handleFinishClick()">
+            Submit &amp; View My Score 🎉
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         3. RESULTS & FULL ANSWER REVIEW SCREEN
+         ====================================================================== -->
+    <section id="results-screen" class="hidden">
+      <div class="card">
+        <div class="score-hero">
+          <div class="badge">Quiz Completed! 🎉</div>
+          <div class="score-circle">
+            <div id="score-fraction" class="score-fraction">0/55</div>
+            <div id="score-percent" class="score-percent">0%</div>
+          </div>
+          <h1 style="margin-bottom: 10px;">Your Anatomy Prep Results</h1>
+          <p class="results-message">
+            So proud of you for finishing, my love! You're going to crush the real exam! ❤️🩺✨
+          </p>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-box green">
+            <div id="stat-correct" class="stat-num">0</div>
+            <div class="stat-label">Correct</div>
+          </div>
+          <div class="stat-box red">
+            <div id="stat-wrong" class="stat-num">0</div>
+            <div class="stat-label">Missed</div>
+          </div>
+          <div class="stat-box amber">
+            <div id="stat-skipped" class="stat-num">0</div>
+            <div class="stat-label">Unanswered</div>
+          </div>
+        </div>
+
+        <div class="results-actions">
+          <button type="button" id="retake-missed-btn" class="btn btn-primary" onclick="startQuiz(true)">
+            Retake Missed Questions 🔁
+          </button>
+          <button type="button" class="btn btn-secondary" onclick="resetToHome()">
+            Retake Full Quiz ❤️
+          </button>
+        </div>
+      </div>
+
+      <!-- Filterable Full Review List -->
+      <div class="card">
+        <h2 style="font-size: 1.2rem; font-weight: 800; margin-bottom: 12px;">Answer Key &amp; Review</h2>
+        <div class="filter-tabs">
+          <button type="button" id="filter-all" class="filter-tab active" onclick="filterReview('all')">All (55)</button>
+          <button type="button" id="filter-wrong" class="filter-tab" onclick="filterReview('wrong')">Missed &amp; Skipped (0)</button>
+          <button type="button" id="filter-correct" class="filter-tab" onclick="filterReview('correct')">Correct (0)</button>
+        </div>
+        <div id="review-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Custom Unanswered Confirmation Modal -->
+  <div id="confirm-modal" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="modal-title">Submit Quiz Now? ❤️</div>
+      <p id="modal-message" class="modal-body">
+        You still have unanswered questions. Would you like to submit now and view your score anyway?
+      </p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-secondary" style="padding: 10px 16px; min-height: 42px;" onclick="closeModal()">
+          Keep Answering
+        </button>
+        <button type="button" class="btn btn-primary" style="width: auto; padding: 10px 18px; min-height: 42px;" onclick="confirmSubmit()">
+          View My Score
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* ==========================================================================
+       COMPLETE 55-QUESTION UPPER LIMB & BREAST ANATOMY DATASET
+       ========================================================================== */
+    const ALL_QUESTIONS = [
+      { id: 1, q: "Subclavius is inserted into the:", options: ["Coracoid process", "Subclavian groove on the middle ⅓ of the inferior surface of the clavicle", "Superior surface of the clavicle", "Acromion process"], correct: 1 },
+      { id: 2, q: "The clavipectoral fascia lies between:", options: ["Pectoralis major and pectoralis minor", "Subclavius and pectoralis minor", "Serratus anterior and pectoralis minor", "Subclavius and clavicle"], correct: 1 },
+      { id: 3, q: "Which part of the humerus articulates with the glenoid cavity?", options: ["Greater tubercle", "Lesser tubercle", "Head of the humerus", "Surgical neck"], correct: 2 },
+      { id: 4, q: "The anterior wall of the axilla is formed by all of the following EXCEPT:", options: ["Pectoralis major", "Pectoralis minor", "Subclavius", "Subscapularis"], correct: 3 },
+      { id: 5, q: "The radial nerve has root values:", options: ["C5–T1", "C5, C6, C7", "C8 and T1", "C5 and C6"], correct: 0 },
+      { id: 6, q: "The part of a bone farthest away from the point of attachment of a limb is described as:", options: ["Anterior", "Cranial", "Distal", "Proximal"], correct: 2 },
+      { id: 7, q: "The nerve supply of pectoralis major is:", options: ["Long thoracic nerve", "Lateral pectoral nerve", "Nerve to subclavius", "Medial and lateral pectoral nerves"], correct: 3 },
+      { id: 8, q: "The roots of the brachial plexus lie between:", options: ["Scalenus anterior and scalenus medius", "Trapezius and levator scapulae", "Scalenus medius and scalenus posterior", "Sternocleidomastoid and scalenus anterior"], correct: 0 },
+      { id: 9, q: "The clavipectoral fascia splits above to enclose the:", options: ["Pectoralis minor", "Pectoralis major", "Serratus anterior", "Subclavius"], correct: 3 },
+      { id: 10, q: "Which part of the axillary artery lies superior (proximal) to the pectoralis minor muscle?", options: ["1st part of the axillary artery", "2nd part of the axillary artery", "3rd part of the axillary artery", "Subclavian artery"], correct: 0 },
+      { id: 11, q: "The glenoid cavity is best described as:", options: ["Deep and circular", "Flat and rectangular", "Shallow and pear shaped", "Deep and triangular"], correct: 2 },
+      { id: 12, q: "The axillary artery is divided into three parts by the:", options: ["Teres major", "Pectoralis major", "Pectoralis minor", "Subclavius"], correct: 2 },
+      { id: 13, q: "Branches of the upper trunk include:", options: ["Dorsal scapular nerve and long thoracic nerve", "Suprascapular nerve and nerve to subclavius", "Lateral pectoral nerve and musculocutaneous nerve", "Upper and lower subscapular nerve"], correct: 1 },
+      { id: 14, q: "The typical limb posture in Erb's palsy is:", options: ["Arms abducted, forearm flexed and supinated", "Arms adducted and laterally rotated, forearm flexed", "Arms adducted and medially rotated, forearm extended and pronated", "Arms abducted and medially rotated, forearm extended"], correct: 2 },
+      { id: 15, q: "The anterior axillary fold is formed by the:", options: ["Latissimus dorsi", "Pectoralis major", "Serratus anterior", "Pectoralis minor"], correct: 1 },
+      { id: 16, q: "The divisions of the brachial plexus lie:", options: ["Posterior to the clavicle", "In the axilla", "Anterior to the clavicle", "Between the scalenus muscles"], correct: 0 },
+      { id: 17, q: "The breast is classified as which type of gland?", options: ["Apocrine", "Holocrine", "Merocrine", "Endocrine"], correct: 0 },
+      { id: 18, q: "The deep relations of the breast include all of the following EXCEPT:", options: ["Retromammary space", "Pectoralis major", "Serratus anterior", "Latissimus dorsi"], correct: 3 },
+      { id: 19, q: "Serratus anterior arises from the outer surface of the:", options: ["Upper 4 ribs", "Upper 6 ribs", "Upper 8 ribs", "Lower 8 ribs"], correct: 2 },
+      { id: 20, q: "The 3rd part of the axillary artery extends from the lower border of pectoralis minor to the:", options: ["Surgical neck of the humerus", "Lower border of latissimus dorsi", "Lower border of teres major", "Upper border of teres major"], correct: 2 },
+      { id: 21, q: "Which of these is NOT a content of the axilla?", options: ["Axillary artery", "Axillary vein", "Subclavian artery", "Brachial plexus"], correct: 2 },
+      { id: 22, q: "The part of the clavicle that ossifies in cartilage is the:", options: ["Lateral end", "Medial end", "Middle of the shaft", "Lateral third"], correct: 1 },
+      { id: 23, q: "The costal surface of the scapula gives origin to:", options: ["Supraspinatus", "Infraspinatus", "Subscapularis", "Teres minor"], correct: 2 },
+      { id: 24, q: "The other secondary centres of the scapula fuse by about:", options: ["10 years", "15 years", "20 years", "30 years"], correct: 2 },
+      { id: 25, q: "The axillary tail of Spence lies at the level of the:", options: ["1st rib", "3rd rib", "4th rib", "7th rib"], correct: 1 },
+      { id: 26, q: "The axillary artery is a continuation of:", options: ["Brachiocephalic artery", "Subclavian artery", "Common carotid artery", "Brachial artery"], correct: 1 },
+      { id: 27, q: "How many main parts does the brachial plexus have?", options: ["3", "4", "5", "6"], correct: 2 },
+      { id: 28, q: "The nerve supplying subclavius arises from the:", options: ["Lateral cord", "Posterior cord", "Upper trunk of the brachial plexus", "Lower trunk of the brachial plexus"], correct: 2 },
+      { id: 29, q: "Which part of pectoralis major helps in flexion of the arm?", options: ["Sternocostal head", "Clavicular head", "Part from the external oblique aponeurosis", "Both heads equally"], correct: 1 },
+      { id: 30, q: "The medial cutaneous nerve of the arm has root values:", options: ["C5, C6", "C6, C7", "C8, T1", "C5, C6, C7"], correct: 2 },
+      { id: 31, q: "The clavipectoral fascia continues downward as the:", options: ["Axillary sheath", "Suspensory ligament of the axilla", "Prevertebral fascia", "Deltoid fascia"], correct: 1 },
+      { id: 32, q: "The branches of the 2nd part of the axillary artery are the:", options: ["Highest thoracic and subscapular arteries", "Thoracoacromial and lateral thoracic arteries", "Anterior and posterior circumflex humeral arteries", "Subscapular and lateral thoracic arteries"], correct: 1 },
+      { id: 33, q: "The base of the breast is formed by pectoralis major, serratus anterior and:", options: ["Rectus abdominis", "Internal oblique", "Trapezius", "External oblique abdominis"], correct: 3 },
+      { id: 34, q: "The nipple contains which type of muscle?", options: ["Skeletal muscle", "Cardiac muscle", "Circular and longitudinal smooth muscle", "No muscle"], correct: 2 },
+      { id: 35, q: "The first secondary centre of the scapula appears in the:", options: ["Coracoid process", "Acromion process", "Inferior angle", "Medial border"], correct: 0 },
+      { id: 36, q: "How many necks does the humerus have?", options: ["1", "2", "3", "4"], correct: 1 },
+      { id: 37, q: "The coracohumeral ligament extends from the:", options: ["Acromion to the humerus", "Coracoid process to the humerus", "Glenoid cavity to the clavicle", "Scapular spine to the humerus"], correct: 1 },
+      { id: 38, q: "The medial two-thirds of the clavicular shaft is:", options: ["Flat and concave forwards", "Round and convex forwards", "Flat and convex forwards", "Round and concave forwards"], correct: 1 },
+      { id: 39, q: "Winging of the scapula results from paralysis of:", options: ["Pectoralis major", "Trapezius", "Serratus anterior", "Subclavius"], correct: 2 },
+      { id: 40, q: "The primary ossification centre of the scapula appears in the body during:", options: ["4th week of IUL", "8th week of IUL", "12th week of IUL", "1st year after birth"], correct: 1 },
+      { id: 41, q: "How many glenohumeral ligaments are present?", options: ["One", "Two", "Three", "Four"], correct: 2 },
+      { id: 42, q: "Medially, the capsule of the shoulder joint is attached around:", options: ["Acromion", "Coracoid process", "Margin of the glenoid cavity", "Spine of the scapula"], correct: 2 },
+      { id: 43, q: "The clavicle starts ossifying in which week of intrauterine life?", options: ["2nd to 3rd week", "5th to 6th week", "8th to 9th week", "12th week"], correct: 1 },
+      { id: 44, q: "The suspensory ligaments of Cooper are formed by the:", options: ["Fatty stroma", "Fibrous stroma", "Parenchyma", "Areolar skin"], correct: 1 },
+      { id: 45, q: "The suspensory ligament of Cooper anchors the:", options: ["Nipple to the areola", "Skin to the pectoral fascia", "Breast to the ribs", "Pectoral fascia to the clavicle"], correct: 1 },
+      { id: 46, q: "Which of these supplies the breast?", options: ["Internal thoracic artery perforating the 2nd to 6th intercostal spaces", "Lateral thoracic artery", "Superior thoracic artery", "All of the above"], correct: 3 },
+      { id: 47, q: "The axillary lymph nodes are grouped as all of the following EXCEPT:", options: ["Anterior (pectoral)", "Lateral (humeral)", "Inferior (popliteal)", "Posterior (subscapular)"], correct: 2 },
+      { id: 48, q: "The axillary sheath is continuous with the:", options: ["Clavipectoral fascia", "Prevertebral fascia", "Deep fascia of the arm", "Pretracheal fascia"], correct: 1 },
+      { id: 49, q: "The correct sequence of the parts of the brachial plexus from the spine to the axilla is:", options: ["Roots, divisions, trunks, cords, branches", "Roots, trunks, divisions, cords, branches", "Trunks, roots, cords, divisions, branches", "Roots, cords, trunks, divisions, branches"], correct: 1 },
+      { id: 50, q: "Which of these meets at Erb's point?", options: ["C5", "Long thoracic nerve", "Suprascapular nerve", "Axillary nerve"], correct: 2 },
+      { id: 51, q: "Which of these is a feature of Horner's syndrome, which may occur when T1 is involved?", options: ["Mydriasis", "Ptosis", "Hyperhidrosis", "Exophthalmos"], correct: 1 },
+      { id: 52, q: "The action of pectoralis minor includes:", options: ["Elevation of the shoulder", "Depression of the shoulder", "Abduction of the arm", "Lateral rotation of the arm"], correct: 1 },
+      { id: 53, q: "Pectoralis major is inserted into the:", options: ["Floor of the bicipital groove", "Medial lip of the bicipital groove", "Lateral lip of the bicipital groove", "Lesser tuberosity"], correct: 2 },
+      { id: 54, q: "Horizontally, the breast extends at the level of the 4th costal cartilage from the lateral sternal border to the:", options: ["Anterior axillary line", "Midaxillary line", "Posterior axillary line", "Midclavicular line"], correct: 1 },
+      { id: 55, q: "The nipple is situated at the level of the:", options: ["2nd intercostal space", "3rd intercostal space", "4th intercostal space", "6th intercostal space"], correct: 2 }
+    ];
+
+    /* ==========================================================================
+       APPLICATION STATE
+       ========================================================================== */
+    let studyMode = "exam"; // "exam" | "instant"
+    let activeQuestions = [];
+    let userAnswers = []; // stores selected option index or null
+    let currentIndex = 0;
+    let navigatorOpen = false;
+    let currentReviewFilter = "all";
+
+    const LETTERS = ["A", "B", "C", "D"];
+
+    /* ==========================================================================
+       START SCREEN CONTROLS
+       ========================================================================== */
+    function selectMode(mode) {
+      studyMode = mode;
+      document.getElementById("mode-exam").classList.toggle("active", mode === "exam");
+      document.getElementById("mode-instant").classList.toggle("active", mode === "instant");
+      document.getElementById("check-exam").classList.toggle("hidden", mode !== "exam");
+      document.getElementById("check-instant").classList.toggle("hidden", mode !== "instant");
+    }
+
+    function startQuiz(missedOnly) {
+      if (missedOnly) {
+        const missedPool = activeQuestions.filter((item, idx) => userAnswers[idx] !== item.correct);
+        activeQuestions = missedPool.length > 0 ? missedPool : [...ALL_QUESTIONS];
+      } else {
+        activeQuestions = [...ALL_QUESTIONS];
+      }
+
+      userAnswers = new Array(activeQuestions.length).fill(null);
+      currentIndex = 0;
+      navigatorOpen = false;
+
+      document.getElementById("start-screen").classList.add("hidden");
+      document.getElementById("results-screen").classList.add("hidden");
+      document.getElementById("quiz-screen").classList.remove("hidden");
+      document.getElementById("navigator-panel").classList.add("hidden");
+      document.getElementById("nav-toggle-label").textContent = "All Questions ▾";
+
+      document.getElementById("mode-indicator").textContent =
+        studyMode === "instant" ? "⚡ Instant Feedback" : "📝 Exam Mode";
+
+      buildNavigator();
+      renderQuestion();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function resetToHome() {
+      document.getElementById("results-screen").classList.add("hidden");
+      document.getElementById("quiz-screen").classList.add("hidden");
+      document.getElementById("start-screen").classList.remove("hidden");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    /* ==========================================================================
+       QUIZ RENDERING & INTERACTION
+       ========================================================================== */
+    function buildNavigator() {
+      const grid = document.getElementById("navigator-grid");
+      grid.innerHTML = "";
+      activeQuestions.forEach((item, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "nav-dot";
+        btn.textContent = item.id;
+        btn.onclick = () => {
+          currentIndex = idx;
+          renderQuestion();
+        };
+        grid.appendChild(btn);
+      });
+    }
+
+    function updateNavigatorStyles() {
+      const dots = document.getElementById("navigator-grid").children;
+      for (let i = 0; i < dots.length; i++) {
+        const dot = dots[i];
+        dot.className = "nav-dot";
+        if (i === currentIndex) dot.classList.add("current");
+
+        const ans = userAnswers[i];
+        if (ans !== null) {
+          if (studyMode === "instant") {
+            dot.classList.add(ans === activeQuestions[i].correct ? "instant-correct" : "instant-wrong");
+          } else {
+            dot.classList.add("answered");
+          }
+        }
+      }
+    }
+
+    function toggleNavigator() {
+      navigatorOpen = !navigatorOpen;
+      document.getElementById("navigator-panel").classList.toggle("hidden", !navigatorOpen);
+      document.getElementById("nav-toggle-label").textContent = navigatorOpen ? "Hide Grid ▴" : "All Questions ▾";
+    }
+
+    function renderQuestion() {
+      const qObj = activeQuestions[currentIndex];
+      const total = activeQuestions.length;
+      const selectedIdx = userAnswers[currentIndex];
+      const answeredCount = userAnswers.filter((a) => a !== null).length;
+
+      // Update top progress bar
+      document.getElementById("current-q-num").textContent = currentIndex + 1;
+      document.getElementById("total-q-num").textContent = total;
+      document.getElementById("answered-count").textContent = answeredCount;
+      document.getElementById("progress-fill").style.width = `${((currentIndex + 1) / total) * 100}%`;
+
+      // Question title
+      document.getElementById("q-pill").textContent = `Question ${qObj.id}`;
+      document.getElementById("question-text").textContent = qObj.q;
+
+      // Render options
+      const optionsContainer = document.getElementById("options-list");
+      optionsContainer.innerHTML = "";
+
+      const isLockedInstant = studyMode === "instant" && selectedIdx !== null;
+
+      qObj.options.forEach((optText, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "option-btn";
+        if (isLockedInstant) btn.classList.add("locked");
+
+        if (studyMode === "exam") {
+          if (selectedIdx === idx) btn.classList.add("selected");
+        } else if (selectedIdx !== null) {
+          if (idx === qObj.correct) {
+            btn.classList.add("correct-reveal");
+          } else if (idx === selectedIdx && selectedIdx !== qObj.correct) {
+            btn.classList.add("wrong-reveal");
+          }
+        }
+
+        btn.innerHTML = `
+          <span class="option-letter">${LETTERS[idx]}</span>
+          <span class="option-label">${optText}</span>
+        `;
+
+        btn.onclick = () => handleOptionSelect(idx);
+        optionsContainer.appendChild(btn);
+      });
+
+      // Instant feedback message banner
+      const feedbackBox = document.getElementById("instant-feedback-box");
+      if (studyMode === "instant" && selectedIdx !== null) {
+        feedbackBox.classList.remove("hidden", "is-correct", "is-wrong");
+        if (selectedIdx === qObj.correct) {
+          feedbackBox.classList.add("is-correct");
+          feedbackBox.textContent = "✅ Spot on, my love! That's the right answer.";
+        } else {
+          feedbackBox.classList.add("is-wrong");
+          feedbackBox.textContent = `❌ Close! The correct answer is ${LETTERS[qObj.correct]}. ${qObj.options[qObj.correct]}`;
+        }
+      } else {
+        feedbackBox.classList.add("hidden");
+      }
+
+      // Prev / Next buttons
+      document.getElementById("prev-btn").disabled = currentIndex === 0;
+      document.getElementById("next-btn").disabled = currentIndex === total - 1;
+
+      updateNavigatorStyles();
+    }
+
+    function handleOptionSelect(optionIndex) {
+      if (studyMode === "instant" && userAnswers[currentIndex] !== null) {
+        return; // Prevent changing after instant reveal
+      }
+      userAnswers[currentIndex] = optionIndex;
+      renderQuestion();
+    }
+
+    function prevQuestion() {
+      if (currentIndex > 0) {
+        currentIndex--;
+        renderQuestion();
+      }
+    }
+
+    function nextQuestion() {
+      if (currentIndex < activeQuestions.length - 1) {
+        currentIndex++;
+        renderQuestion();
+      }
+    }
+
+    /* ==========================================================================
+       SUBMIT & RESULTS LOGIC
+       ========================================================================== */
+    function handleFinishClick() {
+      const unanswered = userAnswers.filter((a) => a === null).length;
+      if (unanswered > 0) {
+        document.getElementById("modal-message").textContent =
+          `You still have ${unanswered} unanswered question${unanswered === 1 ? "" : "s"}. Would you like to submit now and view your score anyway?`;
+        document.getElementById("confirm-modal").classList.remove("hidden");
+      } else {
+        showResults();
+      }
+    }
+
+    function closeModal() {
+      document.getElementById("confirm-modal").classList.add("hidden");
+    }
+
+    function confirmSubmit() {
+      closeModal();
+      showResults();
+    }
+
+    function showResults() {
+      document.getElementById("quiz-screen").classList.add("hidden");
+      document.getElementById("results-screen").classList.remove("hidden");
+
+      const total = activeQuestions.length;
+      let correctCount = 0;
+      let wrongCount = 0;
+      let skippedCount = 0;
+
+      activeQuestions.forEach((item, idx) => {
+        const ans = userAnswers[idx];
+        if (ans === null) {
+          skippedCount++;
+        } else if (ans === item.correct) {
+          correctCount++;
+        } else {
+          wrongCount++;
+        }
+      });
+
+      const pct = Math.round((correctCount / total) * 100);
+
+      document.getElementById("score-fraction").textContent = `${correctCount}/${total}`;
+      document.getElementById("score-percent").textContent = `${pct}%`;
+      document.getElementById("stat-correct").textContent = correctCount;
+      document.getElementById("stat-wrong").textContent = wrongCount;
+      document.getElementById("stat-skipped").textContent = skippedCount;
+
+      const missedTotal = wrongCount + skippedCount;
+      const retakeMissedBtn = document.getElementById("retake-missed-btn");
+      if (missedTotal > 0) {
+        retakeMissedBtn.classList.remove("hidden");
+        retakeMissedBtn.textContent = `Retake Missed Questions (${missedTotal}) 🔁`;
+      } else {
+        retakeMissedBtn.classList.add("hidden");
+      }
+
+      document.getElementById("filter-all").textContent = `All (${total})`;
+      document.getElementById("filter-wrong").textContent = `Missed & Skipped (${missedTotal})`;
+      document.getElementById("filter-correct").textContent = `Correct (${correctCount})`;
+
+      filterReview("all");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function filterReview(filterType) {
+      currentReviewFilter = filterType;
+      document.getElementById("filter-all").classList.toggle("active", filterType === "all");
+      document.getElementById("filter-wrong").classList.toggle("active", filterType === "wrong");
+      document.getElementById("filter-correct").classList.toggle("active", filterType === "correct");
+
+      const list = document.getElementById("review-list");
+      list.innerHTML = "";
+
+      activeQuestions.forEach((item, idx) => {
+        const ans = userAnswers[idx];
+        const isCorrect = ans === item.correct;
+        const isSkipped = ans === null;
+
+        if (filterType === "correct" && !isCorrect) return;
+        if (filterType === "wrong" && isCorrect) return;
+
+        const card = document.createElement("div");
+        card.className = `review-item ${isCorrect ? "review-correct" : isSkipped ? "review-skipped" : "review-wrong"}`;
+
+        const statusClass = isCorrect ? "correct" : isSkipped ? "skipped" : "wrong";
+        const statusText = isCorrect ? "✅ Correct" : isSkipped ? "⚠️ Unanswered" : "❌ Missed";
+
+        let answerDetailsHTML = "";
+        if (isCorrect) {
+          answerDetailsHTML = `
+            <div class="review-answer-line right-ans">
+              Your Answer: <strong>${LETTERS[item.correct]}. ${item.options[item.correct]}</strong>
+            </div>
+          `;
+        } else if (isSkipped) {
+          answerDetailsHTML = `
+            <div class="review-answer-line user-skipped">
+              Your Answer: <em>Not answered</em>
+            </div>
+            <div class="review-answer-line right-ans">
+              Correct Answer: <strong>${LETTERS[item.correct]}. ${item.options[item.correct]}</strong>
+            </div>
+          `;
+        } else {
+          answerDetailsHTML = `
+            <div class="review-answer-line user-wrong">
+              Your Answer: ${LETTERS[ans]}. ${item.options[ans]}
+            </div>
+            <div class="review-answer-line right-ans">
+              Correct Answer: <strong>${LETTERS[item.correct]}. ${item.options[item.correct]}</strong>
+            </div>
+          `;
+        }
+
+        card.innerHTML = `
+          <div class="review-header">
+            <span style="font-size: 0.82rem; font-weight: 800; color: var(--text-muted);">Question ${item.id}</span>
+            <span class="review-status ${statusClass}">${statusText}</span>
+          </div>
+          <div class="review-q">${item.q}</div>
+          ${answerDetailsHTML}
+        `;
+
+        list.appendChild(card);
+      });
+    }
+  </script>
+</body>
+</html>
